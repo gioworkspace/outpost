@@ -1,0 +1,30 @@
+# OUTPOST ingestion Worker (Cloudflare Workers Free plan).
+name = "outpost-worker"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# Treat the SQL migration as a text module so the Worker can bootstrap its own schema.
+rules = [{ type = "Text", globs = ["**/*.sql"], fallthrough = true }]
+
+[triggers]
+# Every 3 minutes. Each invocation EITHER ingests up to MAX_SOURCES_PER_RUN due sources (rotating by
+# next_due) OR rebuilds the snapshot, so each stays inside the free plan's 10 ms CPU budget.
+# 480 invocations/day ≈ 0.5% of the 100,000 requests/day free quota.
+crons = ["*/3 * * * *"]
+
+[vars]
+MAX_SOURCES_PER_RUN = "4"
+ENGINE_ARTICLE_LIMIT = "350"
+# Set to your Pages URL if the app calls the Worker directly (not needed when using the Pages Function proxy).
+ALLOWED_ORIGIN = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "outpost"
+# Replace with the ID shown in Cloudflare dashboard → Storage & Databases → D1 → outpost.
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "../migrations"
+
+[observability]
+enabled = true
