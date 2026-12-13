@@ -70,6 +70,8 @@ export async function handleApi(req: Request, db: DB | undefined, corsOrigin: st
     }
     return json(404, { error: 'not_found' });
   } catch (e) {
-    return json(500, { error: 'internal', detail: e instanceof Error ? e.message.slice(0, 100) : 'error' });
+    const msg = e instanceof Error ? e.message : String(e);
+    if (/no such table/i.test(msg)) return json(503, { error: 'no_snapshot_yet', hint: 'The scheduled Worker has not completed its first run yet. Wait a few minutes.' });
+    return json(500, { error: 'internal', detail: msg.slice(0, 100) });
   }
 }
