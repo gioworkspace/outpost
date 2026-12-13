@@ -3,7 +3,11 @@
     "target": "ES2022",
     "module": "ESNext",
     "moduleResolution": "Bundler",
-    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
     "jsx": "react-jsx",
     "strict": true,
     "noUnusedLocals": true,
@@ -12,7 +16,16 @@
     "skipLibCheck": true,
     "noEmit": true,
     "isolatedModules": true,
-    "types": ["@cloudflare/workers-types", "node", "vite/client"]
+    "types": [
+      "@cloudflare/workers-types",
+      "node"
+    ]
   },
-  "include": ["app/src", "shared", "worker/src", "functions", "tests", "scripts/*.ts", "*.d.ts"]
+  "include": [
+    "shared",
+    "worker/src",
+    "functions",
+    "tests",
+    "*.d.ts"
+  ]
 }

@@ -1,0 +1,10 @@
+import type { Category, Likelihood, Region, Severity } from '../../shared/types';
+export const SEV_FR: Record<Severity, string> = { low: 'Faible', moderate: 'Modéré', significant: 'Important', high: 'Élevé', critical: 'Critique', unknown: 'Indéterminé' };
+export const SEV_LEVEL: Record<Severity, number> = { low: 1, moderate: 2, significant: 3, high: 4, critical: 5, unknown: 0 };
+export const CAT_FR: Record<Category, string> = { weather: 'Météo extrême', infrastructure: 'Infrastructure', supply: 'Approvisionnement', fuel: 'Carburant / économie', geopolitics: 'Géopolitique', health: 'Santé publique', disaster: 'Catastrophe naturelle', other: 'Autre' };
+export const REGION_FR: Record<Region, string> = { canada: 'Canada', northAmerica: 'Amérique du Nord', world: 'Monde' };
+export const LIKELY_FR: Record<Likelihood, string> = { low: 'Probabilité faible', moderate: 'Probabilité modérée', high: 'Probabilité élevée', unknown: 'Probabilité indéterminée' };
+export const STATUS_FR: Record<string, string> = { observed: 'En cours (observé)', forecast: 'Prévu (prévision officielle)', inference: 'Inférence', unverified: 'Non vérifié', resolved: 'Terminé' };
+export const CONF_FR: Record<string, string> = { low: 'faible', moderate: 'modérée', high: 'élevée', unknown: 'inconnue' };
+export const PREC_FR: Record<string, string> = { exact: 'position exacte', approximate: 'position approximative', region: 'région entière (approx.)' };
+export const img = (key: string) => `/assets/kit/${key}.png`;

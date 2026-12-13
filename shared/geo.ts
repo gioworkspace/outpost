@@ -75,15 +75,9 @@ export function admin1At(lon: number, lat: number): string | null {
   return best;
 }
 
-export const CA_PROVINCES = ['QC', 'ON', 'NB', 'NS', 'PE', 'NL', 'MB', 'SK', 'AB', 'BC', 'YT', 'NT', 'NU'];
-export function isCanadianScope(s: string) { return CA_PROVINCES.includes(s) || s === 'CA'; }
-
-export const SCOPES: Record<string, { label: string; members: string[] }> = {
-  QC: { label: 'Québec', members: ['QC'] },
-  ON: { label: 'Ontario', members: ['ON'] },
-  ATL: { label: 'Provinces atlantiques', members: ['NB', 'NS', 'PE', 'NL'] },
-  CA: { label: 'Canada', members: CA_PROVINCES },
-};
+export { CA_PROVINCES, isCanadianScope, SCOPES } from './scopes';
+import { CA_PROVINCES, isCanadianScope } from './scopes';
+void CA_PROVINCES; void isCanadianScope;
 
 /** Approximate centroid of a GeoJSON Polygon/MultiPolygon (vertex average of outer rings, bounded work). */
 export function roughCentroid(geom: unknown): [number, number] | null {
