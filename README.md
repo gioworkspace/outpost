@@ -3,6 +3,7 @@
 PWA installable (React/TypeScript/Vite) sur Cloudflare Pages, avec un Worker planifié + D1 qui ingère
 uniquement des flux publics gratuits et applique des règles déterministes (aucune IA, aucun service payant).
 
+- **App en ligne : https://outpost-419.pages.dev** (Worker : outpost-worker.yellow-mode-8f70.workers.dev)
 - **Déployer depuis l'iPhone : [DEPLOY.md](DEPLOY.md)**
 - Limites, compromis visuels, quotas, licences : [docs/LIMITATIONS.md](docs/LIMITATIONS.md)
 - Preuves de test : [docs/evidence](docs/evidence) (33 tests, typecheck), captures : [docs/screenshots](docs/screenshots)
