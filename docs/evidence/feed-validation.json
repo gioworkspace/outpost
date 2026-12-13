@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T17:38:03.388Z",
+  "checkedAt": "2026-12-13T17:41:08.357Z",
   "results": [
     {
       "id": "eccc-qc",
@@ -14,7 +14,7 @@
       "alerts": 2,
       "today": 0,
       "newest": null,
-      "ms": 430
+      "ms": 179
     },
     {
       "id": "eccc-ca",
@@ -29,7 +29,7 @@
       "alerts": 6,
       "today": 0,
       "newest": null,
-      "ms": 178
+      "ms": 55
     },
     {
       "id": "nws-border",
@@ -44,7 +44,7 @@
       "alerts": 8,
       "today": 0,
       "newest": null,
-      "ms": 309
+      "ms": 360
     },
     {
       "id": "nws-extreme",
@@ -59,7 +59,7 @@
       "alerts": 0,
       "today": 0,
       "newest": null,
-      "ms": 118
+      "ms": 116
     },
     {
       "id": "usgs-sig",
@@ -74,7 +74,7 @@
       "alerts": 2,
       "today": 0,
       "newest": null,
-      "ms": 78
+      "ms": 42
     },
     {
       "id": "gdacs",
@@ -89,7 +89,7 @@
       "alerts": 0,
       "today": 0,
       "newest": null,
-      "ms": 3478
+      "ms": 2140
     },
     {
       "id": "cccs",
@@ -104,13 +104,13 @@
       "alerts": 0,
       "today": 0,
       "newest": null,
-      "ms": 758
+      "ms": 313
     },
     {
       "id": "who-don",
       "name": "OMS — bulletins d’épidémies",
       "url": "https://www.who.int/feeds/entity/csr/don/en/rss.xml",
-      "enabledInRegistry": true,
+      "enabledInRegistry": false,
       "ok": false,
       "status": 404,
       "error": "http_404",
@@ -120,7 +120,7 @@
       "alerts": 0,
       "today": 0,
       "newest": null,
-      "ms": 480
+      "ms": 148
     },
     {
       "id": "rc-grands-titres",
@@ -135,7 +135,7 @@
       "alerts": 0,
       "today": 12,
       "newest": "2026-12-13T16:56:19.000Z",
-      "ms": 311
+      "ms": 332
     },
     {
       "id": "rc-national",
@@ -150,7 +150,7 @@
       "alerts": 0,
       "today": 3,
       "newest": "2026-12-13T10:34:32.000Z",
-      "ms": 466
+      "ms": 252
     },
     {
       "id": "ledevoir",
@@ -165,7 +165,7 @@
       "alerts": 0,
       "today": 8,
       "newest": "2026-12-13T16:16:48.000Z",
-      "ms": 113
+      "ms": 69
     },
     {
       "id": "lapresse",
@@ -180,7 +180,7 @@
       "alerts": 0,
       "today": 7,
       "newest": "2026-12-13T17:00:00.000Z",
-      "ms": 358
+      "ms": 175
     },
     {
       "id": "cbc-canada",
@@ -195,7 +195,7 @@
       "alerts": 0,
       "today": 10,
       "newest": "2026-12-13T14:07:41.000Z",
-      "ms": 151
+      "ms": 129
     },
     {
       "id": "cbc-montreal",
@@ -210,7 +210,7 @@
       "alerts": 0,
       "today": 4,
       "newest": "2026-12-13T17:35:18.000Z",
-      "ms": 173
+      "ms": 35
     },
     {
       "id": "globalnews-canada",
@@ -225,13 +225,13 @@
       "alerts": 0,
       "today": 1,
       "newest": "2026-12-13T14:59:55.000Z",
-      "ms": 633
+      "ms": 94
     },
     {
       "id": "ctv-top",
       "name": "CTV News — Top stories",
       "url": "https://www.ctvnews.ca/rss/ctvnews-ca-top-stories-public-rss-1.822009",
-      "enabledInRegistry": true,
+      "enabledInRegistry": false,
       "ok": false,
       "status": 404,
       "error": "http_404",
@@ -241,7 +241,7 @@
       "alerts": 0,
       "today": 0,
       "newest": null,
-      "ms": 1047
+      "ms": 120
     },
     {
       "id": "bbc-us-canada",
@@ -256,7 +256,7 @@
       "alerts": 0,
       "today": 1,
       "newest": "2026-12-13T11:33:40.000Z",
-      "ms": 165
+      "ms": 603
     },
     {
       "id": "npr-news",
@@ -271,13 +271,13 @@
       "alerts": 0,
       "today": 8,
       "newest": "2026-12-13T16:15:09.000Z",
-      "ms": 246
+      "ms": 304
     },
     {
       "id": "f24-ameriques",
       "name": "France 24 — Amériques",
       "url": "https://www.france24.com/fr/am%C3%A9riques/rss",
-      "enabledInRegistry": true,
+      "enabledInRegistry": false,
       "ok": false,
       "status": 0,
       "error": "too_many_redirects",
@@ -287,7 +287,7 @@
       "alerts": 0,
       "today": 0,
       "newest": null,
-      "ms": 213
+      "ms": 268
     },
     {
       "id": "bbc-world",
@@ -302,7 +302,7 @@
       "alerts": 0,
       "today": 4,
       "newest": "2026-12-13T16:43:12.000Z",
-      "ms": 33
+      "ms": 70
     },
     {
       "id": "f24-fr",
@@ -317,7 +317,7 @@
       "alerts": 0,
       "today": 23,
       "newest": "2026-12-13T15:46:45.000Z",
-      "ms": 91
+      "ms": 109
     },
     {
       "id": "aljazeera",
@@ -332,7 +332,7 @@
       "alerts": 0,
       "today": 25,
       "newest": "2026-12-13T16:58:28.000Z",
-      "ms": 176
+      "ms": 148
     },
     {
       "id": "cbc-world",
@@ -347,7 +347,7 @@
       "alerts": 0,
       "today": 4,
       "newest": "2026-12-13T13:40:55.000Z",
-      "ms": 99
+      "ms": 102
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T17:38:24.082Z",
-  "buildMs": 10,
+  "generatedAt": "2026-12-13T17:41:16.122Z",
+  "buildMs": 9,
   "coverage": {
-    "sourcesHealthy": 19,
-    "sourcesEnabled": 23,
-    "officialHealthy": 6,
+    "sourcesHealthy": 20,
+    "sourcesEnabled": 20,
+    "officialHealthy": 7,
     "articlesToday": 105,
     "localDayStart": "2026-12-13T05:00:00.000Z"
   },
@@ -109,12 +109,6 @@
     {
       "title": "Séisme M5.2 — 8 km NNW of Minto, Alaska",
       "category": "disaster",
-      "severity": "moderate",
-      "status": "observed"
-    },
-    {
-      "title": "Manifestations du Hezbollah, explosion en Serbie, gouvernement israélien : la semaine en images",
-      "category": "weather",
       "severity": "moderate",
       "status": "observed"
     }
