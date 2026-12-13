@@ -23,7 +23,7 @@ ALLOWED_ORIGIN = ""
 binding = "DB"
 database_name = "outpost"
 # Replace with the ID shown in Cloudflare dashboard → Storage & Databases → D1 → outpost.
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "a7a14ab3-9f3c-4321-929c-c04d85b841b4"
 migrations_dir = "../migrations"
 
 [observability]
