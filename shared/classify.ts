@@ -15,7 +15,7 @@ const RULES: Rule[] = [
 ];
 
 // Context that means "not a current real threat"
-const NEGATIONS = /\b(exercice|simulation|drill|rehearsal|retrospective|il y a (\d+|dix|vingt|cent) ans|years? ago|anniversary|anniversaire|commemor|souvenir|hypothetique|hypothetical|what if|et si|annule(e|s)? l'avertissement|warning (ended|cancelled|canceled|lifted)|fin de l'avertissement|leve(e)? (l'alerte|l'avertissement)|film|serie tele|tv series|movie|jeu video|video game|book review|critique de livre|recette|recipe|sport|nhl|lnh|hockey|nfl|nba|mlb|soccer|football|match|playoffs?|series? (finale|eliminatoire)|olymp)\b/;
+const NEGATIONS = /\b(exercice|simulation|drill|rehearsal|retrospective|il y a (\d+|dix|vingt|cent) ans|years? ago|anniversary|anniversaire|commemor|souvenir|hypothetique|hypothetical|what if|et si|annule(e|s)? l'avertissement|warning (ended|cancelled|canceled|lifted)|fin de l'avertissement|leve(e)? (l'alerte|l'avertissement)|film|serie tele|tv series|movie|jeu video|video game|book review|critique de livre|recette|recipe|sport|nhl|lnh|hockey|nfl|nba|mlb|soccer|football|match|playoffs?|series? (finale|eliminatoire)|olymp|en images|in pictures|photos? of the (week|day)|week in pictures|semaine en images|revue de (la semaine|l'annee)|year in review)\b/;
 
 export interface Classification { category: Category; score: number; negated: boolean; matched: string[] }
 

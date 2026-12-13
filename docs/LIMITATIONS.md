@@ -1,11 +1,10 @@
 # Limites connues, compromis visuels et bloqueurs
 
 ## Bloqueurs
-1. **Flux en direct non validés depuis l'environnement de développement.** Le bac à sable bloque les sites de
-   nouvelles ; les 23 sources (`shared/sources.ts`) sont des URL publiques documentées, mais aucune n'a été
-   récupérée en vrai ici. Les parseurs sont testés sur des échantillons au format réel (fixtures étiquetées).
-   Une validation via GitHub Actions attend votre accord. Sinon : après déploiement, `/api/health` montre
-   l'état de chaque source ; une source en échec répété est simplement ignorée.
+1. **Flux en direct : validés le 2026-12-13** via GitHub Actions (`docs/evidence/feed-validation.json`,
+   `live-run.log`). 20 sources sur 23 fonctionnent et donnent des articles du jour. Désactivées : OMS DON (404),
+   CTV (404), France 24 Amériques (boucle de redirection). Le pipeline complet sur données réelles :
+   167 articles, 17 événements, construction 10 ms. La vérification se relance chaque lundi.
 2. **Aucun test sur un vrai iPhone.** Les captures viennent de Chrome sans tête à 440×956 (DPR 2), zone
    sûre simulée à 62 px. À vérifier à l'installation : encoche, barre d'accueil, mise à jour du service worker.
 

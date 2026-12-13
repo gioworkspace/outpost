@@ -70,7 +70,7 @@ export const SOURCES: SourceDef[] = [
   },
   {
     id: 'who-don', name: 'OMS — bulletins d’épidémies', publisher: 'Organisation mondiale de la Santé', ownerGroup: 'who',
-    url: 'https://www.who.int/feeds/entity/csr/don/en/rss.xml', parser: 'who-don', region: 'world', type: 'official', language: 'en', cadenceMin: 60, enabled: true, credibility: 1,
+    url: 'https://www.who.int/feeds/entity/csr/don/en/rss.xml', parser: 'who-don', region: 'world', type: 'official', language: 'en', cadenceMin: 60, enabled: false, credibility: 1, // disabled: HTTP 404 in live validation 2026-12-13
     rights: 'Titres et liens; contenu © OMS (CC BY-NC-SA 3.0 IGO).', attribution: 'Source : Organisation mondiale de la Santé.',
   },
   // ——— News (Québec / Canada) ———
@@ -81,11 +81,11 @@ export const SOURCES: SourceDef[] = [
   { id: 'cbc-canada', name: 'CBC News — Canada', publisher: 'CBC News', ownerGroup: 'cbc-radio-canada', url: 'https://www.cbc.ca/webfeed/rss/rss-canada', parser: 'rss', region: 'canada', type: 'news', language: 'en', cadenceMin: 30, enabled: true, credibility: 0.9, rights: HEADLINES, attribution: '© CBC News' },
   { id: 'cbc-montreal', name: 'CBC News — Montréal', publisher: 'CBC News', ownerGroup: 'cbc-radio-canada', url: 'https://www.cbc.ca/webfeed/rss/rss-canada-montreal', parser: 'rss', region: 'canada', type: 'news', language: 'en', cadenceMin: 60, enabled: true, credibility: 0.9, rights: HEADLINES, attribution: '© CBC News' },
   { id: 'globalnews-canada', name: 'Global News — Canada', publisher: 'Global News', ownerGroup: 'corus', url: 'https://globalnews.ca/canada/feed/', parser: 'rss', region: 'canada', type: 'news', language: 'en', cadenceMin: 30, enabled: true, credibility: 0.8, rights: HEADLINES, attribution: '© Global News' },
-  { id: 'ctv-top', name: 'CTV News — Top stories', publisher: 'CTV News', ownerGroup: 'bell-media', url: 'https://www.ctvnews.ca/rss/ctvnews-ca-top-stories-public-rss-1.822009', parser: 'rss', region: 'canada', type: 'news', language: 'en', cadenceMin: 30, enabled: true, credibility: 0.85, rights: HEADLINES, attribution: '© CTV News' },
+  { id: 'ctv-top', name: 'CTV News — Top stories', publisher: 'CTV News', ownerGroup: 'bell-media', url: 'https://www.ctvnews.ca/rss/ctvnews-ca-top-stories-public-rss-1.822009', parser: 'rss', region: 'canada', type: 'news', language: 'en', cadenceMin: 30, enabled: false, credibility: 0.85, rights: HEADLINES, attribution: '© CTV News' }, // disabled: HTTP 404 in live validation 2026-12-13
   // ——— News (North America) ———
   { id: 'bbc-us-canada', name: 'BBC News — US & Canada', publisher: 'BBC News', ownerGroup: 'bbc', url: 'https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml', parser: 'rss', region: 'northAmerica', type: 'news', language: 'en', cadenceMin: 30, enabled: true, credibility: 0.9, rights: HEADLINES, attribution: '© BBC' },
   { id: 'npr-news', name: 'NPR — News', publisher: 'NPR', ownerGroup: 'npr', url: 'https://feeds.npr.org/1001/rss.xml', parser: 'rss', region: 'northAmerica', type: 'news', language: 'en', cadenceMin: 30, enabled: true, credibility: 0.85, rights: HEADLINES, attribution: '© NPR' },
-  { id: 'f24-ameriques', name: 'France 24 — Amériques', publisher: 'France 24', ownerGroup: 'france-medias-monde', url: 'https://www.france24.com/fr/am%C3%A9riques/rss', parser: 'rss', region: 'northAmerica', type: 'news', language: 'fr', cadenceMin: 60, enabled: true, credibility: 0.85, rights: HEADLINES, attribution: '© France 24' },
+  { id: 'f24-ameriques', name: 'France 24 — Amériques', publisher: 'France 24', ownerGroup: 'france-medias-monde', url: 'https://www.france24.com/fr/am%C3%A9riques/rss', parser: 'rss', region: 'northAmerica', type: 'news', language: 'fr', cadenceMin: 60, enabled: false, credibility: 0.85, rights: HEADLINES, attribution: '© France 24' }, // disabled: redirect loop in live validation 2026-12-13
   // ——— News (World) ———
   { id: 'bbc-world', name: 'BBC News — World', publisher: 'BBC News', ownerGroup: 'bbc', url: 'https://feeds.bbci.co.uk/news/world/rss.xml', parser: 'rss', region: 'world', type: 'news', language: 'en', cadenceMin: 30, enabled: true, credibility: 0.9, rights: HEADLINES, attribution: '© BBC' },
   { id: 'f24-fr', name: 'France 24 — À la une', publisher: 'France 24', ownerGroup: 'france-medias-monde', url: 'https://www.france24.com/fr/rss', parser: 'rss', region: 'world', type: 'news', language: 'fr', cadenceMin: 30, enabled: true, credibility: 0.85, rights: HEADLINES, attribution: '© France 24' },
