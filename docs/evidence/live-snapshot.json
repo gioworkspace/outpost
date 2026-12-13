@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-12-13T17:38:24.082Z",
+  "buildMs": 10,
+  "coverage": {
+    "sourcesHealthy": 19,
+    "sourcesEnabled": 23,
+    "officialHealthy": 6,
+    "articlesToday": 105,
+    "localDayStart": "2026-12-13T05:00:00.000Z"
+  },
+  "vigilanceByScope": {
+    "QC": "significant",
+    "ON": "significant",
+    "ATL": "moderate",
+    "CA": "significant"
+  },
+  "articles": 167,
+  "events": [
+    {
+      "title": "Winter Storm Warning — Alaska",
+      "category": "weather",
+      "severity": "high",
+      "status": "observed"
+    },
+    {
+      "title": "High Wind Warning — Massachusetts",
+      "category": "weather",
+      "severity": "high",
+      "status": "forecast"
+    },
+    {
+      "title": "High Wind Warning — Montana",
+      "category": "weather",
+      "severity": "high",
+      "status": "observed"
+    },
+    {
+      "title": "Flood Watch — Washington",
+      "category": "weather",
+      "severity": "high",
+      "status": "forecast"
+    },
+    {
+      "title": "Winter Storm Warning — Montana",
+      "category": "weather",
+      "severity": "high",
+      "status": "forecast"
+    },
+    {
+      "title": "Winter Storm Warning — Washington",
+      "category": "weather",
+      "severity": "high",
+      "status": "observed"
+    },
+    {
+      "title": "Winter Storm Watch — Alaska",
+      "category": "weather",
+      "severity": "high",
+      "status": "observed"
+    },
+    {
+      "title": "Winter Storm Warning — Oregon",
+      "category": "weather",
+      "severity": "high",
+      "status": "observed"
+    },
+    {
+      "title": "Avertissement de blizzard — Québec",
+      "category": "weather",
+      "severity": "significant",
+      "status": "forecast"
+    },
+    {
+      "title": "Avertissement de vent — Québec",
+      "category": "weather",
+      "severity": "significant",
+      "status": "forecast"
+    },
+    {
+      "title": "Avertissement de blizzard — Nunavut",
+      "category": "weather",
+      "severity": "significant",
+      "status": "observed"
+    },
+    {
+      "title": "Avertissement de neige — Colombie-Britannique",
+      "category": "weather",
+      "severity": "significant",
+      "status": "forecast"
+    },
+    {
+      "title": "Avertissement de bourrasques de neige — Ontario",
+      "category": "weather",
+      "severity": "significant",
+      "status": "observed"
+    },
+    {
+      "title": "Avertissement de neige — Nunavut",
+      "category": "weather",
+      "severity": "significant",
+      "status": "observed"
+    },
+    {
+      "title": "Le Canada et l’Inde concluent un accord de libre-échange",
+      "category": "supply",
+      "severity": "moderate",
+      "status": "observed"
+    },
+    {
+      "title": "Séisme M5.2 — 8 km NNW of Minto, Alaska",
+      "category": "disaster",
+      "severity": "moderate",
+      "status": "observed"
+    },
+    {
+      "title": "Manifestations du Hezbollah, explosion en Serbie, gouvernement israélien : la semaine en images",
+      "category": "weather",
+      "severity": "moderate",
+      "status": "observed"
+    }
+  ],
+  "homePicks": {
+    "canada": "Le Canada et l'Inde scellent leur réconciliation avec un accord de libre-échange",
+    "northAmerica": "Lee Majors, «l’Homme de six millions» s’est éteint à l’âge de 87 ans",
+    "world": "\"Capturé vivant\" : en Inde, le tigre évadé d'un zoo retrouvé après huit jours de cavale"
+  }
+}
