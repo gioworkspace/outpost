@@ -1,23 +1,29 @@
 {
-  "generatedAt": "2026-12-13T17:41:16.122Z",
-  "buildMs": 9,
+  "generatedAt": "2026-12-14T12:51:49.031Z",
+  "buildMs": 12,
   "coverage": {
-    "sourcesHealthy": 20,
+    "sourcesHealthy": 19,
     "sourcesEnabled": 20,
     "officialHealthy": 7,
-    "articlesToday": 105,
-    "localDayStart": "2026-12-13T05:00:00.000Z"
+    "articlesToday": 92,
+    "localDayStart": "2026-12-14T05:00:00.000Z"
   },
   "vigilanceByScope": {
     "QC": "significant",
     "ON": "significant",
-    "ATL": "moderate",
+    "ATL": "significant",
     "CA": "significant"
   },
-  "articles": 167,
+  "articles": 155,
   "events": [
     {
       "title": "Winter Storm Warning — Alaska",
+      "category": "weather",
+      "severity": "high",
+      "status": "observed"
+    },
+    {
+      "title": "High Wind Warning — Alaska",
       "category": "weather",
       "severity": "high",
       "status": "observed"
@@ -29,25 +35,37 @@
       "status": "forecast"
     },
     {
+      "title": "High Wind Warning — Maine",
+      "category": "weather",
+      "severity": "high",
+      "status": "forecast"
+    },
+    {
       "title": "High Wind Warning — Montana",
       "category": "weather",
       "severity": "high",
-      "status": "observed"
+      "status": "forecast"
+    },
+    {
+      "title": "High Wind Watch — Montana",
+      "category": "weather",
+      "severity": "high",
+      "status": "forecast"
     },
     {
       "title": "Flood Watch — Washington",
       "category": "weather",
       "severity": "high",
-      "status": "forecast"
+      "status": "observed"
     },
     {
-      "title": "Winter Storm Warning — Montana",
+      "title": "Tornado Watch — AM",
       "category": "weather",
       "severity": "high",
-      "status": "forecast"
+      "status": "observed"
     },
     {
-      "title": "Winter Storm Warning — Washington",
+      "title": "Tornado Watch — Floride",
       "category": "weather",
       "severity": "high",
       "status": "observed"
@@ -56,22 +74,34 @@
       "title": "Winter Storm Watch — Alaska",
       "category": "weather",
       "severity": "high",
-      "status": "observed"
+      "status": "forecast"
     },
     {
-      "title": "Winter Storm Warning — Oregon",
+      "title": "Tornado Watch — GM",
       "category": "weather",
       "severity": "high",
       "status": "observed"
     },
     {
-      "title": "Avertissement de blizzard — Québec",
+      "title": "Avertissement de pluie — Québec",
       "category": "weather",
       "severity": "significant",
       "status": "forecast"
     },
     {
+      "title": "Avertissement de blizzard — Québec",
+      "category": "weather",
+      "severity": "significant",
+      "status": "observed"
+    },
+    {
       "title": "Avertissement de vent — Québec",
+      "category": "weather",
+      "severity": "significant",
+      "status": "observed"
+    },
+    {
+      "title": "Avertissement de neige — Québec",
       "category": "weather",
       "severity": "significant",
       "status": "forecast"
@@ -83,10 +113,28 @@
       "status": "observed"
     },
     {
-      "title": "Avertissement de neige — Colombie-Britannique",
+      "title": "Avertissement de pluie verglaçante — Terre-Neuve-et-Labrador",
       "category": "weather",
       "severity": "significant",
       "status": "forecast"
+    },
+    {
+      "title": "Avertissement de pluie — Terre-Neuve-et-Labrador",
+      "category": "weather",
+      "severity": "significant",
+      "status": "forecast"
+    },
+    {
+      "title": "Avertissement de neige — Colombie-Britannique",
+      "category": "weather",
+      "severity": "significant",
+      "status": "observed"
+    },
+    {
+      "title": "Avertissement de blizzard — Manitoba",
+      "category": "weather",
+      "severity": "significant",
+      "status": "observed"
     },
     {
       "title": "Avertissement de bourrasques de neige — Ontario",
@@ -95,27 +143,57 @@
       "status": "observed"
     },
     {
+      "title": "Avertissement de blizzard — Yukon",
+      "category": "weather",
+      "severity": "significant",
+      "status": "forecast"
+    },
+    {
       "title": "Avertissement de neige — Nunavut",
       "category": "weather",
       "severity": "significant",
       "status": "observed"
     },
     {
-      "title": "Le Canada et l’Inde concluent un accord de libre-échange",
-      "category": "supply",
-      "severity": "moderate",
+      "title": "Avertissement de neige — Ontario",
+      "category": "weather",
+      "severity": "significant",
+      "status": "forecast"
+    },
+    {
+      "title": "Avertissement de pluie verglaçante — Alberta",
+      "category": "weather",
+      "severity": "significant",
+      "status": "forecast"
+    },
+    {
+      "title": "Avertissement de vent — Colombie-Britannique",
+      "category": "weather",
+      "severity": "significant",
+      "status": "forecast"
+    },
+    {
+      "title": "Séisme M5.4 — 73 km ENE of Dingxi, China",
+      "category": "disaster",
+      "severity": "significant",
+      "status": "observed"
+    },
+    {
+      "title": "Serbia increases security at military facilities following deadly blasts as death toll rises to 14",
+      "category": "geopolitics",
+      "severity": "significant",
       "status": "observed"
     },
     {
       "title": "Séisme M5.2 — 8 km NNW of Minto, Alaska",
       "category": "disaster",
       "severity": "moderate",
-      "status": "observed"
+      "status": "resolved"
     }
   ],
   "homePicks": {
-    "canada": "Le Canada et l'Inde scellent leur réconciliation avec un accord de libre-échange",
-    "northAmerica": "Lee Majors, «l’Homme de six millions» s’est éteint à l’âge de 87 ans",
-    "world": "\"Capturé vivant\" : en Inde, le tigre évadé d'un zoo retrouvé après huit jours de cavale"
+    "canada": "3rd former Montreal police officer to appear in court Monday",
+    "northAmerica": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+    "world": "Serbia bolsters security at military facilities following deadly blast"
   }
 }
